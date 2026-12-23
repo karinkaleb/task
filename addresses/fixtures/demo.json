@@ -1,0 +1,56 @@
+[
+  {
+    "model": "addresses.city",
+    "pk": 1,
+    "fields": {
+      "name": "Москва"
+    }
+  },
+  {
+    "model": "addresses.city",
+    "pk": 2,
+    "fields": {
+      "name": "Вологда"
+    }
+  },
+  {
+    "model": "addresses.street",
+    "pk": 1,
+    "fields": {
+      "city": 1,
+      "name": "ул. Тверская"
+    }
+  },
+  {
+    "model": "addresses.street",
+    "pk": 2,
+    "fields": {
+      "city": 2,
+      "name": "ул. Гончарная"
+    }
+  },
+  {
+    "model": "addresses.house",
+    "pk": 1,
+    "fields": {
+      "street": 1,
+      "number": "2к1"
+    }
+  },
+  {
+    "model": "addresses.house",
+    "pk": 2,
+    "fields": {
+      "street": 1,
+      "number": "4а"
+    }
+  },
+  {
+    "model": "addresses.house",
+    "pk": 3,
+    "fields": {
+      "street": 2,
+      "number": "44"
+    }
+  }
+]
