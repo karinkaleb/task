@@ -8,7 +8,7 @@ python manage.py loaddata demo
 python manage.py runserver
 ```
 
-## Ручки
+## Ручки http://127.0.0.1:8000/api/addresses/
 
 - `GET /api/addresses/` список адресов
 - `GET /api/addresses/{id}/` один адрес
@@ -18,3 +18,5 @@ python manage.py runserver
 {"id": 1, "city": "Вологда", "address": "ул. Гончарная", "house_number": "4а",
  "full_address": "г. Вологда, ул. Гончарная, д. 4а"}
 ```
+
+<img width="1483" height="987" alt="image" src="https://github.com/user-attachments/assets/51518282-c91c-45bd-94e5-8daf8826128f" />
